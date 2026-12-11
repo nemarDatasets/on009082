@@ -1,38 +1,93 @@
 {
   "version": "2.0",
-  "dataset_id": "on009082",
-  "source": "openneuro",
-  "source_id": "ds009082",
+  "pipeline_stage": "validated",
   "title": "EEG Lie Detection Dataset using Emotiv EPOC+: Instructed-Response and Free-Response Protocols",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
-    "Md. Ashikur Rahman": {},
+    "Md. Ashikur Rahman": {
+      "orcid": "0009-0008-3484-8161"
+    },
     "Md Al Nomun": {},
     "Rizu Ahmed": {},
     "Abu Saleh Md Seam": {},
     "Nazmus Sakib": {},
-    "Md. Kafiul Islam": {}
+    "Md. Kafiul Islam": {
+      "orcid": "0000-0001-7654-5726",
+      "affiliations": [
+        {
+          "name": "Independent University",
+          "identifier": "https://ror.org/05qbbf772",
+          "scheme": "ROR"
+        }
+      ]
+    }
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009082.v1.0.3",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.17632/3d5frp7rnv.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009082",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009082",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "No Funding . Supported by the Department of Electrical and Electronic Engineering (EEE), Independent University, Bangladesh"
     }
   ],
-  "acknowledgements": "We thank all the volunteers who took part in the recordings."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "55.70 MB (1727 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".py",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 54 student volunteers who answered 32 yes/no questions while wearing a 14-channel Emotiv EPOC+ headset sampled at 128 Hz. Each answer is labelled truthful or deceptive. The dataset covers two protocols: an instructed-response protocol with 32 participants, where truth/lie labels were assigned in advance, and a free-response protocol with 22 participants, who chose and self-reported their answers. In total there are 1,728 single-question recordings, intended for research on EEG-based lie detection.",
+  "methods_description": "Participants sat in a lab room and heard 32 questions read aloud in English by an interviewer, in four blocks of eight (personal information, general knowledge, control, situation-based). They answered yes or no verbally. In the instructed protocol, blocks were assigned to be answered truthfully or deceptively. In the free protocol, participants chose per question and ticked Truth or Lie on a paper form. EEG was recorded with an Emotiv EPOC+ headset (saline sensors, 14 channels, 128 Hz) using EmotivPRO, with signal quality checked before each session. Raw CSV exports were converted to EDF with one recording per question.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "lie detection"
+    },
+    {
+      "term": "deception"
+    },
+    {
+      "term": "Emotiv EPOC+"
+    },
+    {
+      "term": "consumer-grade EEG"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "5b6d98741950bfc325b4acd1710b4b750d087490c07102b082b4faa8d6a94e0c"
 }
