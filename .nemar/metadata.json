@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Lie Detection Dataset using Emotiv EPOC+: Instructed-Response and Free-Response Protocols",
-  "description": "EEG recordings from 54 student volunteers who answered 32 yes/no questions while wearing a 14-channel Emotiv EPOC+ headset sampled at 128 Hz. Each answer is labelled truthful or deceptive. Two protocols are included: an instructed-response protocol (32 participants) with pre-assigned truth/lie blocks, and a free-response protocol (22 participants) where participants chose and self-reported their answers. The dataset gives 1,728 short recordings, one per question per participant, for research on EEG-based lie detection.",
-  "methods_description": "Participants sat in a lab room and were read 32 questions aloud in English, in four blocks of eight (personal information, general knowledge, control, situation-based). They answered verbally with yes or no. In the free protocol they also ticked Truth or Lie on a paper form. EEG was recorded with an Emotiv EPOC+ headset with saline sensors and EmotivPRO software at 128 Hz. Signal quality was checked before each session. Raw CSV exports were converted to EDF.",
+  "description": "EEG recordings from 54 student volunteers who answered 32 yes/no questions while wearing a 14-channel Emotiv EPOC+ headset sampled at 128 Hz. Each answer is labelled truthful or deceptive. Two protocols are included: an instructed-response protocol (32 participants) with pre-assigned truth/lie blocks, and a free-response protocol (22 participants) with self-reported labels. The dataset comprises 1,728 short recordings, intended for lie detection and deception classification research.",
+  "methods_description": "Participants sat in a lab room and were asked 32 questions read aloud in English, in four blocks of eight (personal information, general knowledge, control, situation-based). They answered verbally with yes or no. EEG was recorded with an Emotiv EPOC+ headset (saline sensors, 14 channels, 128 Hz) using EmotivPRO, and signal quality was checked before each session. In the free protocol, participants also marked each answer as Truth or Lie on a paper form. Raw CSV exports were converted to EDF.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "consumer-grade EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -89,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5b6d98741950bfc325b4acd1710b4b750d087490c07102b082b4faa8d6a94e0c"
+  "source_hash": "3c5338ee5f2607fb184e1283378ee6e7f2faedb29e3b3048fac0b92cf7d504a4"
 }
