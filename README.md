@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009082-blue)](https://doi.org/10.82901/nemar.on009082)
+
 # EEG Lie Detection Dataset using Emotiv EPOC+: Instructed-Response and Free-Response Protocols
 
 EEG recordings from 54 participants who answered 32 yes/no questions while wearing a 14-channel Emotiv EPOC+ headset (128 Hz). Each answer is labelled as truthful or deceptive. Two protocols were run with the same questions, each with a different group of participants:
