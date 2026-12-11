@@ -22,12 +22,13 @@
   "Funding": [
     "No Funding . Supported by the Department of Electrical and Electronic Engineering (EEE), Independent University, Bangladesh"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds009082.v1.0.3",
+  "DatasetDOI": "10.82901/nemar.on009082",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds009082.v1.0.3",
       "URL": "https://openneuro.org/datasets/ds009082/versions/1.0.3",
       "Version": "1.0.3"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
